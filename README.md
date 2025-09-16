@@ -1,3 +1,4 @@
+HEAD
 # Somali Text Classification (NLP Project)
 
 This project builds a simple text classification model for the Somali language.  
@@ -45,3 +46,6 @@ python src/train.py
 - Expand dataset with more Somali texts
 - Add deep learning models (LSTMs, Transformers)
 - Deploy with FastAPI/Streamlit
+=======
+# Somali-Text-Classification-Project
+>>>>>>> 9ed5eb9c8b2e7d372c76c7f4fefd120e56dd85dc
